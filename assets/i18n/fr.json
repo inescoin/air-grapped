@@ -1,0 +1,533 @@
+{
+    "LANGUAGE": {
+        "SELECT": "Choisir la langue"
+    },
+    "HOME": {
+        "SIGN_TX": {
+            "TITLE": "Signer une Transaction",
+            "DESC": "Signer des requêtes hors ligne"
+        },
+        "MANAGE_WALLETS": {
+            "TITLE": "Portefeuilles",
+            "DESC": "Créer ou importer des portefeuilles"
+        },
+        "MASTER_PASSWORD": {
+            "TITLE": "Mot de Passe",
+            "DESC": "Changer votre mot de passe de chiffrement"
+        },
+        "METAMASK": {
+            "TITLE": "Synchronisation MetaMask",
+            "DESC": "Synchroniser avec MetaMask via QR"
+        },
+        "SECURITY": {
+            "TITLE": "Avis de Sécurité",
+            "DESC": "Gardez votre appareil hors ligne pour une sécurité maximale"
+        }
+    },
+    "CHANGE_PASSWORD": {
+        "TITLE": "Changer le Mot de Passe",
+        "CURRENT_PASSWORD": "Mot de Passe Actuel",
+        "CURRENT_PASSWORD_PLACEHOLDER": "Entrez le mot de passe actuel",
+        "REQUIREMENTS_TITLE": "Votre nouveau mot de passe doit respecter ces critères :",
+        "REQ_LENGTH": "Au moins 14 caractères",
+        "REQ_UPPERCASE": "Au moins 1 majuscule (A-Z)",
+        "REQ_DIGIT": "Au moins 1 chiffre (0-9)",
+        "REQ_SPECIAL": "Au moins 1 caractère spécial",
+        "NEW_PASSWORD": "Nouveau Mot de Passe",
+        "NEW_PASSWORD_PLACEHOLDER": "Entrez le nouveau mot de passe",
+        "CONFIRM_PASSWORD": "Confirmer le Nouveau Mot de Passe",
+        "CONFIRM_PASSWORD_PLACEHOLDER": "Retapez le nouveau mot de passe",
+        "SUBMIT": "Mettre à jour le Mot de Passe",
+        "SUCCESS": "Mot de passe modifié avec succès",
+        "ERRORS": {
+            "ALL_FIELDS_REQUIRED": "Tous les champs sont requis",
+            "PASSWORDS_DO_NOT_MATCH": "Les nouveaux mots de passe ne correspondent pas",
+            "UPDATE_FAILED": "Échec de la modification du mot de passe",
+            "REQUIRED": "[FR] Required",
+            "MATCH": "[FR] Match",
+            "FAILED": "[FR] Failed"
+        }
+    },
+    "TX_VERIFICATION": {
+        "TITLE": "DEMANDE DE SIGNATURE",
+        "OP_TYPE": "Type d'Opération",
+        "UNKNOWN": "Inconnu",
+        "YOUR_WALLET": "Votre Portefeuille",
+        "DETAILS": "Détails de la Transaction",
+        "NO_DETAILS": "Aucun détail supplémentaire",
+        "WARNING_TITLE": "Vérifiez attentivement tous les détails avant de signer !",
+        "WARNING_DESC": "Une fois signée, cette transaction ne peut pas être annulée. Assurez-vous de faire confiance à l'opération et à toutes les valeurs ci-dessus.",
+        "REFUSE": "REFUSER",
+        "SIGN": "SIGNER",
+        "SIGNERS_TO_ADD": "Signataires à Ajouter",
+        "SIGNERS_TO_REMOVE": "Signataires à Retirer",
+        "APPROVE_TOKEN": "Approuver Jeton",
+        "TO_RECIPIENT": "Au Destinataire",
+        "AMOUNT": "Montant",
+        "LOCK_ID": "ID Verrou",
+        "OPERATION_ID": "ID Opération"
+    },
+    "IMPORT_WALLET": {
+        "MANUAL_ENTRY": "Saisie Manuelle",
+        "SCAN_QR": "Scanner de Code QR",
+        "MNEMONIC": "Mnémonique",
+        "PRIVATE_KEY": "Clé Privée",
+        "SECURITY_NOTICE": "Avis de Sécurité",
+        "NOTICE_1_PK": "Votre clé privée sera chiffrée avec le mot de passe de votre portefeuille",
+        "NOTICE_1_MN": "Votre mnémonique sera chiffrée avec le mot de passe de votre portefeuille",
+        "NOTICE_2_PK": "Ne partagez jamais votre clé privée avec qui que ce soit",
+        "NOTICE_2_MN": "Ne partagez jamais votre phrase de récupération avec qui que ce soit",
+        "NOTICE_3": "Assurez-vous d'être dans un endroit privé",
+        "RESULTS": "Résultats :",
+        "PK_PLACEHOLDER": "Chaîne hexadécimale de 64 caractères, avec ou sans préfixe 0x",
+        "ADD_MNEMONIC": "Ajouter un mnemonic",
+        "ADD_PK": "Ajouter une clé privée",
+        "IMPORT": "Importer",
+        "IMPORTING": "Importation...",
+        "QR_TITLE": "Processus d'Importation QR en 2 Étapes",
+        "QR_STEP_1": "Saisissez le mot de passe de chiffrement QR pour déchiffrer le code QR",
+        "QR_STEP_2": "Saisissez le mot de passe de votre portefeuille pour l'enregistrer",
+        "QR_NOTE": "Il s'agit de deux mots de passe différents pour une sécurité maximale",
+        "START_CAMERA": "Démarrer la Caméra",
+        "STOP_SCANNER": "Arrêter le Scanner",
+        "QR_SUCCESS": "Code QR Scanné avec Succès",
+        "QR_READY": "Prêt à déchiffrer et à importer le(s) portefeuille(s)",
+        "SCAN_ANOTHER": "Scanner un Autre",
+        "CONTINUE": "Continuer",
+        "QR_MODAL_TITLE": "Entrer le Mot de Passe QR",
+        "QR_MODAL_SUBTITLE": "Il s'agit du mot de passe que vous avez utilisé pour chiffrer le code QR lors de l'exportation.",
+        "WALLET_MODAL_TITLE": "Entrer le Mot de Passe",
+        "WALLET_MODAL_SUBTITLE_QR": "Entrez le mot de passe de votre portefeuille pour stocker le(s) portefeuille(s) importé(s).",
+        "WALLET_MODAL_SUBTITLE_MANUAL": "Entrez le mot de passe de votre portefeuille pour chiffrer et stocker le(s) portefeuille(s).",
+        "ENTRIES": "entrées",
+        "ENTRY": "entrée",
+        "SUCCESS": {
+            "SCAN_SUCCESS": "Code QR scanné avec succès !",
+            "QR_DECRYPT_SUCCESS": "Code QR déchiffré avec succès",
+            "IMPORTED_COUNT": "portefeuille(s) importé(s) avec succès !"
+        },
+        "ERRORS": {
+            "SET_PASSWORD": "Veuillez d'abord définir un mot de passe",
+            "FILL_ONE": "Veuillez remplir au moins une entrée",
+            "SCANNER_FAILED": "Échec du démarrage du scanner",
+            "CAMERA_DENIED": "Permission de la caméra refusée. Veuillez activer l'accès à la caméra.",
+            "QR_DECRYPT_FAILED": "Échec du déchiffrement du code QR",
+            "INCORRECT_PW": "Mot de passe du portefeuille incorrect",
+            "IMPORT_FAILED": "Échec de l'importation du portefeuille",
+            "INVALID_ENTRIES": "entrée(s) invalide(s)",
+            "SKIPPED_ENTRIES": "portefeuille(s) ignoré(s) (déjà existants)",
+            "NO_NEW_SPR": "Aucun nouveau portefeuille à importer",
+            "SCAN_QR_FIRST": "Veuillez d'abord scanner un QR",
+            "INVALID_MNEMONIC": "Mnémonique Invalide",
+            "ALREADY_IMPORTED": "Déjà Importé",
+            "WALLET_EXISTS": "Portefeuille Existant",
+            "SKIPPING": "Ignoré"
+        },
+        "REMOVE_ENTRY": "Supprimer l'Entrée",
+        "WALLET_NAME": "Nom du Portefeuille"
+    },
+    "WALLET_SETUP": {
+        "GENERATE_WALLET": "Générer un Portefeuille",
+        "IMPORT_WALLET": "Importer un Portefeuille",
+        "EXPORT_QR": "Exporter en QR",
+        "NO_PASSWORD_TITLE": "Aucun Mot de Passe",
+        "NO_PASSWORD_DESC": "Vous devez définir un mot de passe avant de créer ou d'importer des portefeuilles.",
+        "SET_PASSWORD": "Définir le Mot de Passe Maintenant",
+        "STORED_WALLETS": "Portefeuilles Stockés",
+        "DESELECT_ALL": "Tout Désélectionner",
+        "SELECT_ALL": "Tout Sélectionner",
+        "EXPORT": "Exporter",
+        "WALLET": "Portefeuille",
+        "WALLETS": "Portefeuilles",
+        "VIEW_KEYS": "Voir les Clés",
+        "REMOVE": "Supprimer",
+        "MIGRATION_TITLE": "Mise à Niveau de Sécurité Requise",
+        "MIGRATION_DESC": "Vos portefeuilles sont actuellement stockés non chiffrés. Pour des raisons de sécurité, ils doivent être chiffrés avec un mot de passe. Veuillez définir un mot de passe pour continuer.",
+        "SENSITIVE_INFO": "Informations Sensibles",
+        "NEVER_SHARE": "Ne partagez jamais ces clés avec qui que ce soit",
+        "RECOVERY_PHRASE": "Phrase de Récupération (Mnémonique)",
+        "COPY_MNEMONIC": "Copier la Mnémonique",
+        "PRIVATE_KEY": "Clé Privée",
+        "COPY_PK": "Copier la Clé Privée",
+        "WARNING_KEYS": "Toute personne ayant accès à ces clés peut contrôler votre portefeuille. Gardez-les en sécurité !",
+        "CLOSE": "Fermer",
+        "EXPORT_WALLETS_TITLE": "Exporter les Portefeuilles",
+        "SELECTED": "sélectionné(s)",
+        "SCAN_MAIN_APP": "Scannez ce code QR dans l'application principale pour importer ces adresses dans \"Mise à Jour par Lot des Signataires\"",
+        "EXPORT_DATA": "Données d'Exportation (JSON)",
+        "COPY_JSON": "Copier le JSON",
+        "SUCCESS": {
+            "MIGRATED": "Portefeuilles migrés avec succès ! Vos mnémoniques sont maintenant chiffrées.",
+            "PASSWORD_SET": "Mot de passe défini avec succès !",
+            "WALLET_IMPORTED": "Portefeuille importé avec succès !",
+            "WALLET_CREATED": "Portefeuille créé et vérifié avec succès !",
+            "MNEMONIC_COPIED": "Mnémonique copiée !",
+            "PK_COPIED": "Clé privée copiée !",
+            "PASSWORD_CHANGED": "Mot de passe modifié avec succès !",
+            "WALLET_REMOVED": "Portefeuille \"{{name}}\" supprimé avec succès",
+            "EXPORT_COPIED": "Données d'exportation copiées dans le presse-papiers !",
+            "UNLOCKED": "Portefeuille déverrouillé !"
+        },
+        "ERRORS": {
+            "SECURITY_ALERT": "🔴 ALERTE DE SÉCURITÉ\n\nToutes les données ont été DÉFINITIVEMENT SUPPRIMÉES suite à 50 tentatives de mot de passe erronées.\n\nIl s'agit d'une mesure de sécurité contre les attaques par force brute.\n\nVous devez créer de nouveaux portefeuilles.",
+            "MIGRATION_FAILED": "Échec de la migration",
+            "SET_PASSWORD_FIRST": "Veuillez d'abord définir un mot de passe",
+            "NO_WALLETS_EXPORT": "Aucun portefeuille disponible pour l'exportation",
+            "ENTER_MNEMONIC": "Veuillez entrer une phrase mnémonique",
+            "INCORRECT_PASSWORD": "Mot de passe incorrect",
+            "IMPORT_FAILED": "Échec de l'importation du portefeuille",
+            "INVALID_MNEMONIC": "Phrase mnémonique invalide",
+            "INCORRECT_ORDER": "Ordre incorrect ! Veuillez vérifier votre sauvegarde.",
+            "CREATE_FAILED": "Échec de la création du portefeuille",
+            "DECRYPT_FAILED": "Échec du déchiffrement",
+            "COPY_FAILED": "Échec de la copie",
+            "CURRENT_PASSWORD_REQUIRED": "Mot de passe actuel requis",
+            "CHANGE_PASSWORD_FAILED": "Échec de la modification du mot de passe",
+            "SELECT_EXPORT": "Veuillez sélectionner au moins un portefeuille à exporter"
+        },
+        "MODAL": {
+            "SET_PASSWORD_TITLE": "Définir le Mot de Passe",
+            "SET_PASSWORD_SUBTITLE": "Ce mot de passe chiffrera toutes les mnémoniques de vos portefeuilles",
+            "ENTER_PASSWORD_TITLE": "Entrer le Mot de Passe",
+            "ENCRYPT_SUBTITLE": "Le mot de passe est requis pour chiffrer le portefeuille",
+            "ENCRYPT_TITLE": "Entrer le Mot de Passe pour Chiffrer",
+            "SIGNING_SUBTITLE": "Ce mot de passe sera requis pour signer",
+            "SENSITIVE_SUBTITLE": "Le mot de passe est requis pour voir les informations sensibles",
+            "CHANGE_PASSWORD_TITLE": "Changer le Mot de Passe",
+            "CHANGE_PASSWORD_SUBTITLE": "Tous les portefeuilles seront rechiffrés avec le nouveau mot de passe",
+            "CONFIRM_REMOVAL_TITLE": "Confirmer la Suppression du Portefeuille",
+            "CONFIRM_REMOVAL_SUBTITLE": "Entrez le mot de passe pour supprimer \"{{name}}\""
+        },
+        "SELECT_WALLET": "Sélectionner un Portefeuille HD",
+        "SELECT_WALLET_DESC": "Choisissez un portefeuille HD à traiter.",
+        "PK_WALLET_WARN": "Les portefeuilles à clé privée ne sont pas affichés.",
+        "SCAN_DESC": "Scannez le code QR pour continuer.",
+        "EXPECTED_ADDR": "Adresses Attendues :",
+        "QR_READY": "Code QR Prêt",
+        "SYNC_FAILED": "Échec de la sync",
+        "CONFIRM": "Confirmer"
+    },
+    "SIGNATURE": {
+        "MM_DETECTED": "QR MetaMask Détecté",
+        "POINT_CAMERA": "Pointez la caméra vers le code QR animé",
+        "CANCEL": "Annuler",
+        "REVIEW_MM": "Vérifier la Requête MetaMask",
+        "TYPE": "Type",
+        "CHAIN": "Chaîne",
+        "TO": "De",
+        "VALUE": "Valeur",
+        "GAS_LIMIT": "Limite de Gaz",
+        "MAX_FEE": "Frais Maximum",
+        "NONCE": "Nonce",
+        "MESSAGE": "Message",
+        "EIP712": "Données EIP-712",
+        "UNKNOWN_ADDRESS": "Adresse non reconnue",
+        "NOT_IN_WALLET": "L'adresse demandée n'est pas dans vos wallets. Vous ne pouvez pas signer cette requête.",
+        "SIGN_WITH": "Signer avec :",
+        "CLOSE": "Fermer",
+        "SIGN": "Signer",
+        "SIGNING": "Signature...",
+        "SIGNED": "Signé !",
+        "SHOW_QR": "Montrez ce code QR à MetaMask",
+        "DONE": "Terminé",
+        "CHOOSE_METHOD": "Choisissez la Méthode d'Entrée",
+        "SCAN_QR": "Scanner un Code QR",
+        "PASTE_JSON": "Coller le JSON",
+        "SCAN_CAMERA_DESC": "Utilisez votre caméra pour scanner un code QR contenant une demande de signature.",
+        "MM_AUTO": "Les codes QR MetaMask sont détectés automatiquement.",
+        "START_SCANNER": "Démarrer le Scanner QR",
+        "CANCEL_SCAN": "Annuler le Scan",
+        "PASTE_DESC": "Collez le JSON de la demande de signature ci-dessous",
+        "PASTE_CLIPBOARD": "Coller du Presse-papiers",
+        "PROCESS": "Traiter la Demande de Signature",
+        "REQUEST_DETAILS": "Détails de la Demande de Signature",
+        "OPERATION": "Opération",
+        "CONTRACT": "Contrat",
+        "TOKEN": "Jeton",
+        "RECIPIENT": "Destinataire",
+        "AMOUNT": "Montant",
+        "WARNING_VERIFY": "⚠️ VÉRIFIEZ TOUS LES DÉTAILS AVANT DE SIGNER",
+        "FROM": "Expéditeur (From)",
+        "DESTINATION": "À (Destination)",
+        "VALUE_ETH": "Valeur (ETH)",
+        "MAX_FEE_GWEI": "Frais Maximum Par Gaz (Gwei)",
+        "FUNCTION": "Fonction",
+        "SECURITY_WARN": "⚠️ Avertissement de Sécurité : Vérifiez que l'adresse de destination et l'opération correspondent à votre intention. Si quelque chose semble suspect, NE signez PAS !",
+        "RAW_DATA": "Voir les Données Brutes de la Requête",
+        "SELECT_WALLETS": "Sélectionner les Portefeuilles pour Signer",
+        "SELECT_WALLETS_DESC": "Sélectionnez un ou plusieurs portefeuilles pour signer cette requête",
+        "SIGN_WITH_WALLETS": "Signer avec",
+        "SUCCESS_TITLE": "Signatures Créées !",
+        "SIGNATURES_GEN": "signature(s) générée(s) avec succès",
+        "SIGNATURE_N": "Signature",
+        "VIEW_LARGE": "Voir le Code QR Agrandie",
+        "VIEW_JSON": "Voir le JSON de Réponse",
+        "COPY_RESPONSE": "Copier la Réponse",
+        "COMBINED_QR": "Code QR Combiné",
+        "ALL_SIGS_DESC": "Scannez ce code QR unique pour toutes les",
+        "COPY_ALL": "Copier Tout le JSON",
+        "SIGN_ANOTHER": "Signer une Autre Requête",
+        "ALL_SIGS": "Toutes les signatures",
+        "SCAN_MAIN": "Scannez ce code QR avec l'application portefeuille principale",
+        "PW_TITLE": "Entrez le Mot de Passe pour Signer",
+        "PW_SUBTITLE": "Un mot de passe est requis pour déchiffrer votre portefeuille",
+        "SUCCESS": {
+            "PASTED": "Collé depuis le presse-papiers !",
+            "REQUEST_LOADED": "Demande de signature chargée !",
+            "CREATED_COUNT": "signature(s) créée(s) !",
+            "RESPONSE_COPIED": "Réponse {{index}} copiée dans le presse-papiers !",
+            "ALL_COPIED": "Toutes les {{count}} réponses copiées !",
+            "MM_REQUEST": "Requête MetaMask : {{label}}",
+            "SIGNED_MM": "Signé ! Montrez le QR à MetaMask."
+        },
+        "ERRORS": {
+            "CLIPBOARD": "Impossible d'accéder au presse-papiers. Veuillez coller manuellement.",
+            "INVALID_FORMAT": "Format de demande de signature invalide",
+            "UNSUPPORTED_OP": "Type d'opération {{op}} non encore supporté",
+            "PARSE_FAILED": "Échec de l'analyse du JSON",
+            "SELECT_WALLET": "Veuillez sélectionner au moins un portefeuille",
+            "NO_REQUEST": "Aucune demande à signer",
+            "SIGN_FAILED": "Échec de la signature",
+            "SENDER_NOT_FOUND": "L'adresse d'expédition ({{addr}}) n'est pas disponible dans ce portefeuille. Impossible de signer.",
+            "FIXED_SENDER": "Cette transaction doit être signée par l'adresse d'expédition spécifique.",
+            "WALLET_NOT_FOUND": "⚠️ Adresse {{addr}}... introuvable dans vos portefeuilles",
+            "MM_PARSE_FAILED": "Échec de l'analyse de la requête MetaMask"
+        },
+        "INFO": {
+            "ANIMATED_QR": "QR animé détecté - pointez la caméra vers le QR animé"
+        },
+        "CHAIN_ID": "ID Chaîne",
+        "WALLETS_SELECTED": "Portefeuilles Sélect.",
+        "SIGNERS_TO_ADD": "Signataires à Ajouter",
+        "SIGNERS_TO_REMOVE": "Signataires à Retirer"
+    },
+    "CREATE_WALLET": {
+        "TITLE": "Créer un Portefeuille",
+        "SET_PASSWORD_WARN": "Veuillez d'abord définir un mot de passe",
+        "REQ_MET": "Veuillez entrer un mot de passe valide respectant tous les critères",
+        "WALLET_CREATED": "Portefeuille créé avec succès !",
+        "CREATE_FAILED": "Échec de la création du portefeuille",
+        "INCORRECT_ORDER": "Ordre incorrect ! Veuillez réessayer.",
+        "INCORRECT_PW": "Mot de passe incorrect",
+        "STEPS": {
+            "RANDOMNESS": "Aléatoire",
+            "BACKUP": "Sauvegarde",
+            "VERIFY": "Vérification"
+        },
+        "GENERATE_TITLE": "Générer de l'entropie",
+        "GENERATE_DESC": "Ajoutez de l'entropie cryptographique en bougeant aléatoirement. Ceci est combiné à l'aléatoire du système pour une sécurité maximale.",
+        "WARNING_TITLE": "Attention ! Notez ces 12 mots dans l'ordre.",
+        "WARNING_DESC": "C'est la SEULE façon de récupérer votre portefeuille si vous perdez votre appareil ou votre mot de passe.",
+        "SECURITY_TIPS_TITLE": "Conseils de Sécurité",
+        "TIP_1": "✓ Écrivez ces mots sur papier",
+        "TIP_2": "✓ Stockez-les en lieu sûr",
+        "TIP_3": "✗ Ne les partagez jamais",
+        "TIP_4": "✗ Aucun stockage numérique",
+        "WALLET_NAME": "Nom du Portefeuille",
+        "WALLET_NAME_PLACEHOLDER": "Entrez un nom pour ce portefeuille",
+        "SKIP_BACKUP": "Sauvegarder plus tard",
+        "WRITTEN_IT_DOWN": "Je les ai notés",
+        "VERIFY_TITLE": "Vérifiez votre sauvegarde",
+        "VERIFY_DESC": "Organisez les mots dans le bon ordre pour prouver que vous les avez sauvegardés.",
+        "SELECTED_WORDS": "Mots Sélectionnés",
+        "AVAILABLE_WORDS": "Mots Disponibles",
+        "RESET": "Réinitialiser",
+        "CONFIRM": "Confirmer"
+    },
+    "UI_COMPONENTS": {
+        "NETWORK_WARNING": "INTERNET DÉTECTÉ - DÉCONNECTEZ POUR LA SÉCURITÉ",
+        "TX_VERIFICATION": {
+            "TITLE": "DEMANDE DE SIGNATURE",
+            "OP_TYPE": "Type d'Opération",
+            "UNKNOWN": "Inconnu",
+            "YOUR_WALLET": "Votre Portefeuille",
+            "DETAILS": "Détails de la Transaction",
+            "NO_DETAILS": "Aucun détail supplémentaire",
+            "WARNING_TITLE": "Vérifiez tous les détails attentivement avant de signer !",
+            "WARNING_DESC": "Une fois signée, cette transaction ne peut pas être annulée. Assurez-vous de faire confiance à l'opération et aux valeurs ci-dessus.",
+            "REFUSE": "❌ REFUSER",
+            "SIGN": "✅ SIGNER"
+        },
+        "ADDRESS_QR": {
+            "TITLE": "Code QR d'Adresse",
+            "COPY_ADDRESS": "Copier l'Adresse",
+            "QR": "QR",
+            "ADDRESS_LABEL": "Adresse",
+            "JSON_FORMAT": "Format JSON",
+            "COPY_JSON": "Copier JSON"
+        },
+        "OFFLINE_WORKFLOW": {
+            "SCAN_QR": "Scanner le QR",
+            "BACK": "Retour"
+        },
+        "ENTROPY": {
+            "MOUSE": "Bougez votre souris aléatoirement dans la zone",
+            "TOUCH": "Glissez votre doigt aléatoirement dans la zone",
+            "GENERATE": "pour générer de l'aléatoire cryptographique.",
+            "COLLECTED": "Entropie collectée ! Vous pouvez générer votre portefeuille.",
+            "HINT_MOUSE": "Bougez la souris ici",
+            "HINT_TOUCH": "Touchez et glissez ici",
+            "COLLECTED_LABEL": "Entropie collectée",
+            "GENERATE_BTN": "Générer le Portefeuille",
+            "SKIP": "Passer — utiliser uniquement l'aléatoire du système"
+        },
+        "MNEMONIC": {
+            "WORDS": "Mots",
+            "RECOVERY_PHRASE": "Phrase de Récupération"
+        },
+        "QR_SCANNER": {
+            "POSITION_CODE": "Positionnez le code QR dans le cadre",
+            "PERMISSION_DENIED": "Permission caméra refusée",
+            "PERMISSION_HELP": "Veuillez autoriser l'accès à votre caméra dans les paramètres de votre navigateur pour scanner les codes QR.",
+            "RETRY_PERMISSION": "Réessayer les permissions",
+            "START_SCANNER": "Ouvrir le scanner",
+            "SWITCH_CAMERA": "Changer de caméra",
+            "STOP_SCANNER": "Arrêter le scanner"
+        }
+    },
+    "EXPORT_WALLET": {
+        "SECURITY": {
+            "TITLE": "Processus de Sécurité en 2 Étapes",
+            "DESC": "Vos QR codes seront chiffrés avec un mot de passe robuste (différent de celui de votre portefeuille) :",
+            "ITEM_1": "Minimum 14 caractères avec majuscules, chiffres et caractères spéciaux",
+            "ITEM_2": "Conservez les QR codes imprimés dans un lieu sécurisé physique",
+            "ITEM_3": "Ne partagez jamais vos QR codes ou mot de passe",
+            "ITEM_4": "Vous aurez besoin de ce mot de passe pour importer les portefeuilles plus tard"
+        },
+        "SELECT": {
+            "TITLE": "Sélectionner les Portefeuilles à Exporter",
+            "ALL": "Tout Sélectionner",
+            "NONE": "Tout Désélectionner",
+            "NO_WALLETS": "Aucun portefeuille disponible",
+            "CREATE_BTN": "Créer ou Importer un Portefeuille",
+            "CONTINUE": "Continuer",
+            "PROCESSING": "Traitement..."
+        },
+        "PASSWORD": {
+            "TITLE": "Étape 2: Mot de Passe de Chiffrement QR",
+            "DESC": "Ce mot de passe chiffre vos codes QR. Il doit être différent de celui du portefeuille.",
+            "INPUT_LABEL": "Mot de passe QR",
+            "INPUT_PLACEHOLDER": "Créez un mot de passe robuste (+14 car)",
+            "CANCEL": "Annuler",
+            "GENERATE": "Générer les Codes QR",
+            "GENERATING": "Génération..."
+        },
+        "RESULT": {
+            "TITLE": "Codes QR Générés !",
+            "SUBTITLE": "Export réussi.",
+            "PRINT_ALL": "Tout Imprimer",
+            "EXPORT_MORE": "En Exporter D'autres",
+            "DOWNLOAD": "Télécharger",
+            "PRINT": "Imprimer",
+            "VIEW_QR": "Voir le QR",
+            "INFO_TITLE": "Important: Sauvegardez vos codes QR en sécurité !",
+            "INFO_DESC": "Imprimez ou téléchargez ces codes QR et conservez-les en sécurité. Vous aurez besoin du mot de passe QR pour les restaurer."
+        },
+        "MODAL": {
+            "ADDRESS": "Adresse",
+            "WARNING_TITLE": "Sauvegarde Chiffrée",
+            "WARNING_DESC": "Ce code QR contient les données chiffrées. Le mot de passe QR est nécessaire pour la restauration.",
+            "CLOSE": "Fermer",
+            "PRINT_PREVIEW_TITLE": "Aperçu avant impression",
+            "CANCEL_PRINT": "Annuler",
+            "CONFIRM_PRINT": "Imprimer"
+        },
+        "WALLET_MODAL": {
+            "TITLE": "Mot de passe du Portefeuille",
+            "DESC": "Veuillez vous authentifier pour exporter vos portefeuilles."
+        },
+        "SET_PASSWORD_WARN": "Veuillez d'abord définir un mot de passe",
+        "SELECT_ONE_WARN": "Veuillez sélectionner au moins un portefeuille",
+        "INCORRECT_PW": "Mot de passe incorrect",
+        "VERIFY_FAILED": "La vérification a échoué",
+        "DIFF_PW_WARN": "Pour des raisons de sécurité, ce mot de passe doit être différent de celui de votre portefeuille.",
+        "EXPORT_SUCCESS": "Export réussi",
+        "EXPORT_FAILED": "Échec de l'exportation",
+        "NO_QR_PRINT": "Aucun QR à imprimer",
+        "POPUP_BLOCKER": "Bloqueur de popup détecté",
+        "DOWNLOADED": "Téléchargement réussi"
+    },
+    "PASSWORD": {
+        "WELCOME": {
+            "TITLE": "Offline Air-Gapped Wallet",
+            "SUBTITLE": "Signez des transactions blockchain en isolation totale. Vos clés privées ne touchent jamais internet."
+        },
+        "FEATURES": {
+            "AIR_GAPPED": {
+                "TITLE": "Sécurité Air-Gapped",
+                "DESC": "Fonctionnement 100% hors ligne"
+            },
+            "ENCRYPTION": {
+                "TITLE": "Chiffrement Local",
+                "DESC": "Les données restent sur l'appareil"
+            },
+            "QR_ONLY": {
+                "TITLE": "Communication QR",
+                "DESC": "Transferts via codes QR visuels uniquement"
+            },
+            "NO_LEAK": {
+                "TITLE": "Aucune Fuite",
+                "DESC": "Clés privées totalement isolées"
+            },
+            "MULTI_SIG": {
+                "TITLE": "Multi-Signature",
+                "DESC": "Compatible portefeuilles multi-sig"
+            },
+            "ONE_ADDRESS": {
+                "TITLE": "Une Seule Adresse",
+                "DESC": "Gestion simplifiée"
+            },
+            "EXPORT": {
+                "TITLE": "Exportable",
+                "DESC": "Export via QR chiffré"
+            },
+            "MULTI_CHAIN": {
+                "TITLE": "Multi-Chaînes",
+                "DESC": "Supporte de nombreux réseaux"
+            },
+            "LOCK_CONTRACT": {
+                "TITLE": "Contrats de Verrouillage",
+                "DESC": "Vesting et transferts programmés"
+            }
+        },
+        "CREATE_BTN": "Créer Mon Mot de Passe",
+        "INFO_ENCRYPTED": "Les données sont chiffrées et stockées localement uniquement",
+        "BACK": "← Retour",
+        "CREATE_TITLE": "Créer un Mot de Passe",
+        "CREATE_DESC": "Ce mot de passe chiffre tous les portefeuilles locaux. S'il est perdu, les données sont irrécupérables.",
+        "PASSWORD_LABEL": "Mot de Passe",
+        "PASSWORD_PLACEHOLDER": "Créez un mot de passe robuste",
+        "CONFIRM_LABEL": "Confirmer",
+        "CONFIRM_PLACEHOLDER": "Ressaisissez le mot de passe",
+        "CREATE_ENCRYPT_BTN": "Créer & Chiffrer Mon Portefeuille",
+        "CREATE_SUCCESS": "Mot de passe créé avec succès !"
+    },
+    "CONFIGURATION": {
+        "TITLE": "Configuration",
+        "DESC": "Gérer les préférences de sécurité et les paramètres de l'application",
+        "SECURITY": {
+            "TITLE": "Paramètres de Sécurité",
+            "AUTO_LOCK": "Délai de Verrouillage Automatique",
+            "AUTO_LOCK_DESC": "Verrouille automatiquement l'application après une période d'inactivité",
+            "REQUIRE_PASSWORD": "Mot de passe requis pour les actions",
+            "REQUIRE_PASSWORD_DESC": "Demander un mot de passe pour signer des transactions ou voir des informations sensibles",
+            "DISCONNECT": "Verrouiller l'Application",
+            "WIPE_DATA": "Supprimer les données de l'appareil",
+            "WIPE_DATA_DESC": "Supprimer définitivement tous les portefeuilles et la configuration",
+            "WIPE_MODAL_TITLE": "Confirmer la suppression des données",
+            "WIPE_MODAL_SUBTITLE": "Cette action est irréversible. Entrez votre mot de passe pour continuer."
+        },
+        "PASSWORD": {
+            "TITLE": "Mot de Passe"
+        },
+        "TIMEOUT_OPTIONS": {
+            "1_MIN": "1 Minute",
+            "5_MIN": "5 Minutes",
+            "15_MIN": "15 Minutes",
+            "30_MIN": "30 Minutes",
+            "1_HOUR": "1 Heure",
+            "60_MIN": "1 Heure",
+            "NEVER": "Jamais (Non Recommandé)"
+        }
+    }
+}

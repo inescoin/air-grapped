@@ -1,0 +1,533 @@
+{
+    "LANGUAGE": {
+        "SELECT": "Select Language"
+    },
+    "HOME": {
+        "SIGN_TX": {
+            "TITLE": "Sign Transaction",
+            "DESC": "Sign offline requests"
+        },
+        "MANAGE_WALLETS": {
+            "TITLE": "Wallets",
+            "DESC": "Create or import wallets"
+        },
+        "MASTER_PASSWORD": {
+            "TITLE": "Master Password",
+            "DESC": "Change your encryption password"
+        },
+        "METAMASK": {
+            "TITLE": "MetaMask Sync",
+            "DESC": "Sync with MetaMask via QR"
+        },
+        "SECURITY": {
+            "TITLE": "Security Notice",
+            "DESC": "Keep your device offline for maximum security"
+        }
+    },
+    "CHANGE_PASSWORD": {
+        "TITLE": "Change Password",
+        "CURRENT_PASSWORD": "Current Password",
+        "CURRENT_PASSWORD_PLACEHOLDER": "Enter current password",
+        "REQUIREMENTS_TITLE": "Your new password must meet these requirements:",
+        "REQ_LENGTH": "At least 14 characters",
+        "REQ_UPPERCASE": "At least 1 uppercase letter (A-Z)",
+        "REQ_DIGIT": "At least 1 digit (0-9)",
+        "REQ_SPECIAL": "At least 1 special character",
+        "NEW_PASSWORD": "New Password",
+        "NEW_PASSWORD_PLACEHOLDER": "Enter new password",
+        "CONFIRM_PASSWORD": "Confirm New Password",
+        "CONFIRM_PASSWORD_PLACEHOLDER": "Re-enter new password",
+        "SUBMIT": "Update Password",
+        "SUCCESS": "Password changed successfully",
+        "ERRORS": {
+            "ALL_FIELDS_REQUIRED": "All fields are required",
+            "PASSWORDS_DO_NOT_MATCH": "New passwords do not match",
+            "UPDATE_FAILED": "Failed to change password",
+            "REQUIRED": "Required",
+            "MATCH": "Match",
+            "FAILED": "Failed"
+        }
+    },
+    "TX_VERIFICATION": {
+        "TITLE": "SIGNATURE REQUEST",
+        "OP_TYPE": "Operation Type",
+        "UNKNOWN": "Unknown",
+        "YOUR_WALLET": "Your Wallet",
+        "DETAILS": "Transaction Details",
+        "NO_DETAILS": "No additional details",
+        "WARNING_TITLE": "Verify all details carefully before signing!",
+        "WARNING_DESC": "Once signed, this transaction cannot be undone. Make sure you trust the operation and all the values shown above.",
+        "REFUSE": "REFUSE",
+        "SIGN": "SIGN",
+        "SIGNERS_TO_ADD": "Signers to Add",
+        "SIGNERS_TO_REMOVE": "Signers to Remove",
+        "APPROVE_TOKEN": "Approve Token",
+        "TO_RECIPIENT": "To Recipient",
+        "AMOUNT": "Amount",
+        "LOCK_ID": "Lock ID",
+        "OPERATION_ID": "Operation ID"
+    },
+    "IMPORT_WALLET": {
+        "MANUAL_ENTRY": "Manual Entry",
+        "SCAN_QR": "Scan QR Code",
+        "MNEMONIC": "Mnemonic",
+        "PRIVATE_KEY": "Private Key",
+        "SECURITY_NOTICE": "Security Notice",
+        "NOTICE_1_PK": "Your private key will be encrypted with your wallet password",
+        "NOTICE_1_MN": "Your mnemonic will be encrypted with your wallet password",
+        "NOTICE_2_PK": "Never share your private key with anyone",
+        "NOTICE_2_MN": "Never share your recovery phrase with anyone",
+        "NOTICE_3": "Make sure you're in a private location",
+        "RESULTS": "Results:",
+        "PK_PLACEHOLDER": "64-character hex string, with or without 0x prefix",
+        "ADD_MNEMONIC": "Add a mnemonic",
+        "ADD_PK": "Add a private key",
+        "IMPORT": "Import",
+        "IMPORTING": "Importing...",
+        "QR_TITLE": "2-Step QR Import Process",
+        "QR_STEP_1": "Enter the QR encryption password to decrypt the QR code",
+        "QR_STEP_2": "Enter your wallet password to store in your wallet",
+        "QR_NOTE": "These are two different passwords for maximum security",
+        "START_CAMERA": "Start Camera",
+        "STOP_SCANNER": "Stop Scanner",
+        "QR_SUCCESS": "QR Code Scanned Successfully",
+        "QR_READY": "Ready to decrypt and import wallet(s)",
+        "SCAN_ANOTHER": "Scan Another",
+        "CONTINUE": "Continue",
+        "QR_MODAL_TITLE": "Enter QR Encryption Password",
+        "QR_MODAL_SUBTITLE": "This is the password you used to encrypt the QR code during export.",
+        "WALLET_MODAL_TITLE": "Enter Wallet Password",
+        "WALLET_MODAL_SUBTITLE_QR": "Enter your wallet password to store the imported wallet(s).",
+        "WALLET_MODAL_SUBTITLE_MANUAL": "Enter your wallet password to encrypt and store the wallet(s).",
+        "ENTRIES": "entries",
+        "ENTRY": "entry",
+        "SUCCESS": {
+            "SCAN_SUCCESS": "QR code scanned successfully!",
+            "QR_DECRYPT_SUCCESS": "QR code decrypted successfully",
+            "IMPORTED_COUNT": "wallet(s) imported successfully!"
+        },
+        "ERRORS": {
+            "SET_PASSWORD": "Please set a password first",
+            "FILL_ONE": "Please fill in at least one entry",
+            "SCANNER_FAILED": "Failed to start scanner",
+            "CAMERA_DENIED": "Camera permission denied. Please enable camera access.",
+            "QR_DECRYPT_FAILED": "Failed to decrypt QR code",
+            "INCORRECT_PW": "Incorrect wallet password",
+            "IMPORT_FAILED": "Failed to import wallet",
+            "INVALID_ENTRIES": "invalid entry/entries",
+            "SKIPPED_ENTRIES": "wallet(s) skipped (already exist)",
+            "NO_NEW_SPR": "No new wallets to import",
+            "SCAN_QR_FIRST": "Please scan a QR code first",
+            "INVALID_MNEMONIC": "Invalid Mnemonic",
+            "ALREADY_IMPORTED": "Already Imported",
+            "WALLET_EXISTS": "Wallet Exists",
+            "SKIPPING": "Skipping"
+        },
+        "REMOVE_ENTRY": "Remove Entry",
+        "WALLET_NAME": "Wallet Name"
+    },
+    "WALLET_SETUP": {
+        "GENERATE_WALLET": "Generate Wallet",
+        "IMPORT_WALLET": "Import Wallet",
+        "EXPORT_QR": "Export to QR",
+        "NO_PASSWORD_TITLE": "No Master Password Set",
+        "NO_PASSWORD_DESC": "You must set a master password before creating or importing wallets.",
+        "SET_PASSWORD": "Set Password Now",
+        "STORED_WALLETS": "Stored Wallets",
+        "DESELECT_ALL": "Deselect All",
+        "SELECT_ALL": "Select All",
+        "EXPORT": "Export",
+        "WALLET": "Wallet",
+        "WALLETS": "Wallets",
+        "VIEW_KEYS": "View Keys",
+        "REMOVE": "Remove",
+        "MIGRATION_TITLE": "Security Upgrade Required",
+        "MIGRATION_DESC": "Your wallets are currently stored unencrypted. For security, they need to be encrypted with a password. Please set a master password to continue.",
+        "SENSITIVE_INFO": "Sensitive Information",
+        "NEVER_SHARE": "Never share these keys with anyone",
+        "RECOVERY_PHRASE": "Recovery Phrase (Mnemonic)",
+        "COPY_MNEMONIC": "Copy Mnemonic",
+        "PRIVATE_KEY": "Private Key",
+        "COPY_PK": "Copy Private Key",
+        "WARNING_KEYS": "Anyone with access to these keys can control your wallet. Keep them secure!",
+        "CLOSE": "Close",
+        "EXPORT_WALLETS_TITLE": "Export Wallets",
+        "SELECTED": "selected",
+        "SCAN_MAIN_APP": "Scan this QR code in the main wallet app to import these addresses into \"Batch Update Signers\"",
+        "EXPORT_DATA": "Export Data (JSON)",
+        "COPY_JSON": "Copy JSON",
+        "SUCCESS": {
+            "MIGRATED": "Wallets migrated successfully! Your mnemonics are now encrypted.",
+            "PASSWORD_SET": "Password set successfully!",
+            "WALLET_IMPORTED": "Wallet imported successfully!",
+            "WALLET_CREATED": "Wallet created and verified successfully!",
+            "MNEMONIC_COPIED": "Mnemonic copied!",
+            "PK_COPIED": "Private key copied!",
+            "PASSWORD_CHANGED": "Password changed successfully!",
+            "WALLET_REMOVED": "Wallet \"{{name}}\" removed successfully",
+            "EXPORT_COPIED": "Export data copied to clipboard!",
+            "UNLOCKED": "Wallet Unlocked!"
+        },
+        "ERRORS": {
+            "SECURITY_ALERT": "🔴 SECURITY ALERT\n\nAll data has been PERMANENTLY DELETED due to 50 consecutive failed password attempts.\n\nThis is a security measure to protect against brute-force attacks.\n\nYou must create new wallets.",
+            "MIGRATION_FAILED": "Migration failed",
+            "SET_PASSWORD_FIRST": "Please set a password first",
+            "NO_WALLETS_EXPORT": "No wallets available to export",
+            "ENTER_MNEMONIC": "Please enter a mnemonic phrase",
+            "INCORRECT_PASSWORD": "Incorrect password",
+            "IMPORT_FAILED": "Failed to import wallet",
+            "INVALID_MNEMONIC": "Invalid mnemonic phrase",
+            "INCORRECT_ORDER": "Incorrect order! Please double check your backup.",
+            "CREATE_FAILED": "Failed to create wallet",
+            "DECRYPT_FAILED": "Failed to decrypt",
+            "COPY_FAILED": "Failed to copy",
+            "CURRENT_PASSWORD_REQUIRED": "Current password required",
+            "CHANGE_PASSWORD_FAILED": "Failed to change password",
+            "SELECT_EXPORT": "Please select at least one wallet to export"
+        },
+        "MODAL": {
+            "SET_PASSWORD_TITLE": "Set Master Password",
+            "SET_PASSWORD_SUBTITLE": "This password will encrypt all your wallet mnemonics",
+            "ENTER_PASSWORD_TITLE": "Enter Password",
+            "ENCRYPT_SUBTITLE": "Password is required to encrypt the wallet",
+            "ENCRYPT_TITLE": "Enter Password to Encrypt Wallet",
+            "SIGNING_SUBTITLE": "This password will be required for signing",
+            "SENSITIVE_SUBTITLE": "Password is required to view sensitive information",
+            "CHANGE_PASSWORD_TITLE": "Change Master Password",
+            "CHANGE_PASSWORD_SUBTITLE": "All wallets will be re-encrypted with the new password",
+            "CONFIRM_REMOVAL_TITLE": "Confirm Wallet Removal",
+            "CONFIRM_REMOVAL_SUBTITLE": "Enter password to remove \"{{name}}\""
+        },
+        "SELECT_WALLET": "Select HD Wallet",
+        "SELECT_WALLET_DESC": "Choose an HD wallet to process.",
+        "PK_WALLET_WARN": "Private key wallets not shown - requires an HD wallet.",
+        "SCAN_DESC": "Scan the QR code to proceed.",
+        "EXPECTED_ADDR": "Expected Addresses:",
+        "QR_READY": "QR Code Ready",
+        "SYNC_FAILED": "Sync Failed",
+        "CONFIRM": "Confirm"
+    },
+    "SIGNATURE": {
+        "MM_DETECTED": "MetaMask QR Detected",
+        "POINT_CAMERA": "Point camera at the animated QR code",
+        "CANCEL": "Cancel",
+        "REVIEW_MM": "Review MetaMask Request",
+        "TYPE": "Type",
+        "CHAIN": "Chain",
+        "TO": "To",
+        "VALUE": "Value",
+        "GAS_LIMIT": "Gas Limit",
+        "MAX_FEE": "Max Fee",
+        "NONCE": "Nonce",
+        "MESSAGE": "Message",
+        "EIP712": "EIP-712 Data",
+        "UNKNOWN_ADDRESS": "Address not recognized",
+        "NOT_IN_WALLET": "The requested address is not in your wallets. You cannot sign this request.",
+        "SIGN_WITH": "Sign with:",
+        "CLOSE": "Close",
+        "SIGN": "Sign",
+        "SIGNING": "Signing...",
+        "SIGNED": "Signed!",
+        "SHOW_QR": "Show this QR code to MetaMask",
+        "DONE": "Done",
+        "CHOOSE_METHOD": "Choose Input Method",
+        "SCAN_QR": "Scan QR Code",
+        "PASTE_JSON": "Paste JSON",
+        "SCAN_CAMERA_DESC": "Use your camera to scan a QR code containing a signature request.",
+        "MM_AUTO": "MetaMask QR codes are auto-detected.",
+        "START_SCANNER": "Start QR Scanner",
+        "CANCEL_SCAN": "Cancel Scan",
+        "PASTE_DESC": "Paste the signature request JSON below",
+        "PASTE_CLIPBOARD": "Paste from Clipboard",
+        "PROCESS": "Process Signature Request",
+        "REQUEST_DETAILS": "Signature Request Details",
+        "OPERATION": "Operation",
+        "CONTRACT": "Contract",
+        "TOKEN": "Token",
+        "RECIPIENT": "Recipient",
+        "AMOUNT": "Amount",
+        "WARNING_VERIFY": "⚠️ VERIFY ALL DETAILS BEFORE SIGNING",
+        "DESTINATION": "To (Destination)",
+        "FROM": "Sender (From)",
+        "VALUE_ETH": "Value (ETH)",
+        "MAX_FEE_GWEI": "Max Fee Per Gas (Gwei)",
+        "FUNCTION": "Function",
+        "SECURITY_WARN": "⚠️ Security Warning: Verify the destination address and operation match your intention. If anything looks suspicious, do NOT sign!",
+        "RAW_DATA": "View Raw Request Data",
+        "SELECT_WALLETS": "Select Signing Wallets",
+        "SELECT_WALLETS_DESC": "Select one or more wallets to sign this request",
+        "SIGN_WITH_WALLETS": "Sign with",
+        "SUCCESS_TITLE": "Signatures Created!",
+        "SIGNATURES_GEN": "signature(s) generated successfully",
+        "SIGNATURE_N": "Signature",
+        "VIEW_LARGE": "View Large QR Code",
+        "VIEW_JSON": "View Response JSON",
+        "COPY_RESPONSE": "Copy Response",
+        "COMBINED_QR": "Combined QR Code",
+        "ALL_SIGS_DESC": "Scan this single QR code for all",
+        "COPY_ALL": "Copy All JSON",
+        "SIGN_ANOTHER": "Sign Another Request",
+        "ALL_SIGS": "All signatures",
+        "SCAN_MAIN": "Scan this QR code with the main wallet app",
+        "PW_TITLE": "Enter Password to Sign",
+        "PW_SUBTITLE": "Password is required to decrypt your wallet",
+        "SUCCESS": {
+            "PASTED": "Pasted from clipboard!",
+            "REQUEST_LOADED": "Signature request loaded!",
+            "CREATED_COUNT": "signature(s) created!",
+            "RESPONSE_COPIED": "Response {{index}} copied to clipboard!",
+            "ALL_COPIED": "All {{count}} responses copied!",
+            "MM_REQUEST": "MetaMask request: {{label}}",
+            "SIGNED_MM": "Signed! Show QR to MetaMask."
+        },
+        "ERRORS": {
+            "CLIPBOARD": "Unable to access clipboard. Please paste manually.",
+            "INVALID_FORMAT": "Invalid signature request format",
+            "UNSUPPORTED_OP": "Operation type {{op}} not yet supported",
+            "PARSE_FAILED": "Failed to parse JSON",
+            "SELECT_WALLET": "Please select at least one wallet",
+            "NO_REQUEST": "No request to sign",
+            "SIGN_FAILED": "Signature failed",
+            "SENDER_NOT_FOUND": "The sender address ({{addr}}) is not available in this wallet. Unable to sign.",
+            "FIXED_SENDER": "This transaction must be signed by the specific sender address.",
+            "WALLET_NOT_FOUND": "⚠️ Address {{addr}}... not found in your wallets",
+            "MM_PARSE_FAILED": "Failed to parse MetaMask request"
+        },
+        "INFO": {
+            "ANIMATED_QR": "Animated QR detected - point camera at the animated QR"
+        },
+        "CHAIN_ID": "Chain ID",
+        "WALLETS_SELECTED": "Wallets Selected",
+        "SIGNERS_TO_ADD": "Signers to Add",
+        "SIGNERS_TO_REMOVE": "Signers to Remove"
+    },
+    "CREATE_WALLET": {
+        "TITLE": "Create Wallet",
+        "SET_PASSWORD_WARN": "Please set a password first",
+        "REQ_MET": "Please enter a valid password matching all requirements",
+        "WALLET_CREATED": "Wallet created successfully!",
+        "CREATE_FAILED": "Failed to create wallet",
+        "INCORRECT_ORDER": "Incorrect order! Please try again.",
+        "INCORRECT_PW": "Incorrect password",
+        "STEPS": {
+            "RANDOMNESS": "Randomness",
+            "BACKUP": "Backup",
+            "VERIFY": "Verify"
+        },
+        "GENERATE_TITLE": "Generate Randomness",
+        "GENERATE_DESC": "Add extra cryptographic entropy by moving randomly. This is combined with system randomness for maximum security.",
+        "WARNING_TITLE": "Warning! Write down these 12 words in order.",
+        "WARNING_DESC": "This is the ONLY way to recover your wallet if you lose your device or password.",
+        "SECURITY_TIPS_TITLE": "Security Tips",
+        "TIP_1": "✓ Write these words on paper",
+        "TIP_2": "✓ Store in a safe place",
+        "TIP_3": "✗ Never share with anyone",
+        "TIP_4": "✗ Never store digitally (no screenshots)",
+        "WALLET_NAME": "Wallet Name",
+        "WALLET_NAME_PLACEHOLDER": "Enter a name for this wallet",
+        "SKIP_BACKUP": "Back up later",
+        "WRITTEN_IT_DOWN": "I've Written It Down",
+        "VERIFY_TITLE": "Verify your backup",
+        "VERIFY_DESC": "Arrange the words in the correct order to prove you have them saved.",
+        "SELECTED_WORDS": "Selected Words",
+        "AVAILABLE_WORDS": "Available Words",
+        "RESET": "Reset",
+        "CONFIRM": "Confirm"
+    },
+    "UI_COMPONENTS": {
+        "NETWORK_WARNING": "INTERNET DETECTED - DISCONNECT FOR SECURITY",
+        "TX_VERIFICATION": {
+            "TITLE": "SIGNATURE REQUEST",
+            "OP_TYPE": "Operation Type",
+            "UNKNOWN": "Unknown",
+            "YOUR_WALLET": "Your Wallet",
+            "DETAILS": "Transaction Details",
+            "NO_DETAILS": "No additional details",
+            "WARNING_TITLE": "Verify all details carefully before signing!",
+            "WARNING_DESC": "Once signed, this transaction cannot be undone. Make sure you trust the operation and all the values shown above.",
+            "REFUSE": "❌ REFUSE",
+            "SIGN": "SIGN"
+        },
+        "ADDRESS_QR": {
+            "TITLE": "Address QR Code",
+            "COPY_ADDRESS": "Copy Address",
+            "QR": "QR",
+            "ADDRESS_LABEL": "Address",
+            "JSON_FORMAT": "JSON Format",
+            "COPY_JSON": "Copy JSON"
+        },
+        "OFFLINE_WORKFLOW": {
+            "SCAN_QR": "Scan QR",
+            "BACK": "Back"
+        },
+        "ENTROPY": {
+            "MOUSE": "Move your mouse randomly inside the box below",
+            "TOUCH": "Swipe your finger randomly inside the box below",
+            "GENERATE": "to generate cryptographic randomness.",
+            "COLLECTED": "Entropy collected! You can now generate your wallet.",
+            "HINT_MOUSE": "Move your mouse here",
+            "HINT_TOUCH": "Touch and swipe here",
+            "COLLECTED_LABEL": "Entropy collected",
+            "GENERATE_BTN": "Generate Wallet",
+            "SKIP": "Skip — use system randomness only"
+        },
+        "MNEMONIC": {
+            "WORDS": "Words",
+            "RECOVERY_PHRASE": "Recovery Phrase"
+        },
+        "QR_SCANNER": {
+            "POSITION_CODE": "Position the QR code within the frame",
+            "PERMISSION_DENIED": "Camera Permission Denied",
+            "PERMISSION_HELP": "Please allow access to your camera in your browser settings to scan QR codes.",
+            "RETRY_PERMISSION": "Retry Permissions",
+            "START_SCANNER": "Open Scanner",
+            "SWITCH_CAMERA": "Switch Camera",
+            "STOP_SCANNER": "Stop Scanner"
+        }
+    },
+    "EXPORT_WALLET": {
+        "SECURITY": {
+            "TITLE": "2-Step Security Process",
+            "DESC": "Your QR codes will be encrypted with a strong password (different from your wallet password):",
+            "ITEM_1": "Minimum 14 characters with uppercase, numbers, and special characters",
+            "ITEM_2": "Store printed QR codes in a physically secure location",
+            "ITEM_3": "Never share your QR password or codes with anyone",
+            "ITEM_4": "You'll need this password to import the wallets later"
+        },
+        "SELECT": {
+            "TITLE": "Select Wallets to Export",
+            "ALL": "Select All",
+            "NONE": "Deselect All",
+            "NO_WALLETS": "No wallets available to export",
+            "CREATE_BTN": "Create or Import Wallet",
+            "CONTINUE": "Continue",
+            "PROCESSING": "Processing..."
+        },
+        "PASSWORD": {
+            "TITLE": "Step 2: Create QR Encryption Password",
+            "DESC": "This password encrypts your QR codes. It must be different from your wallet password.",
+            "INPUT_LABEL": "QR Encryption Password",
+            "INPUT_PLACEHOLDER": "Create a strong password (14+ chars)",
+            "CANCEL": "Cancel",
+            "GENERATE": "Generate QR Codes",
+            "GENERATING": "Generating..."
+        },
+        "RESULT": {
+            "TITLE": "QR Codes Generated!",
+            "SUBTITLE": "Export successful.",
+            "PRINT_ALL": "Print All",
+            "EXPORT_MORE": "Export More",
+            "DOWNLOAD": "Download",
+            "PRINT": "Print",
+            "VIEW_QR": "View QR",
+            "INFO_TITLE": "Important: Save your QR codes securely!",
+            "INFO_DESC": "Print or download these QR codes and store them in a safe place. You'll need your QR encryption password to import them later."
+        },
+        "MODAL": {
+            "ADDRESS": "Address",
+            "WARNING_TITLE": "Encrypted Wallet Backup",
+            "WARNING_DESC": "This QR code contains your encrypted wallet data. You'll need your QR encryption password to restore it.",
+            "CLOSE": "Close",
+            "PRINT_PREVIEW_TITLE": "Print Preview",
+            "CANCEL_PRINT": "Cancel",
+            "CONFIRM_PRINT": "Print"
+        },
+        "WALLET_MODAL": {
+            "TITLE": "Enter Wallet Password",
+            "DESC": "Please authenticate to export your wallets."
+        },
+        "SET_PASSWORD_WARN": "Please set a password first",
+        "SELECT_ONE_WARN": "Please select at least one wallet",
+        "INCORRECT_PW": "Incorrect password",
+        "VERIFY_FAILED": "Verification failed",
+        "DIFF_PW_WARN": "For security reasons, this password must be different from your main wallet password.",
+        "EXPORT_SUCCESS": "Export successful",
+        "EXPORT_FAILED": "Export failed",
+        "NO_QR_PRINT": "No QR to print",
+        "POPUP_BLOCKER": "Popup blocker detected",
+        "DOWNLOADED": "Downloaded successfully"
+    },
+    "PASSWORD": {
+        "WELCOME": {
+            "TITLE": "Offline Air-Gapped Wallet",
+            "SUBTITLE": "Sign blockchain transactions in complete isolation. Your private keys never touch the internet."
+        },
+        "FEATURES": {
+            "AIR_GAPPED": {
+                "TITLE": "Air-Gapped Security",
+                "DESC": "100% offline operation"
+            },
+            "ENCRYPTION": {
+                "TITLE": "Local Encryption",
+                "DESC": "Data stays on your device"
+            },
+            "QR_ONLY": {
+                "TITLE": "QR Communication",
+                "DESC": "Data transfers via visual QR codes only"
+            },
+            "NO_LEAK": {
+                "TITLE": "No Data Leaks",
+                "DESC": "Private keys cannot be leaked"
+            },
+            "MULTI_SIG": {
+                "TITLE": "Multi-Signature",
+                "DESC": "Supports multi-sig wallets"
+            },
+            "ONE_ADDRESS": {
+                "TITLE": "One Address",
+                "DESC": "Simplified management"
+            },
+            "EXPORT": {
+                "TITLE": "Exportable",
+                "DESC": "Export as encrypted QR"
+            },
+            "MULTI_CHAIN": {
+                "TITLE": "Multi-Chain",
+                "DESC": "Supports various networks"
+            },
+            "LOCK_CONTRACT": {
+                "TITLE": "Time Locks",
+                "DESC": "Supports locking contracts"
+            }
+        },
+        "CREATE_BTN": "Create My Master Password",
+        "INFO_ENCRYPTED": "All data is encrypted and stored locally on this device only",
+        "BACK": "← Back",
+        "CREATE_TITLE": "Create Master Password",
+        "CREATE_DESC": "This password encrypts all wallets on this device. If you forget it, your wallets cannot be recovered.",
+        "PASSWORD_LABEL": "Password",
+        "PASSWORD_PLACEHOLDER": "Enter a strong password",
+        "CONFIRM_LABEL": "Confirm Password",
+        "CONFIRM_PLACEHOLDER": "Re-enter your password",
+        "CREATE_ENCRYPT_BTN": "Create & Encrypt My Wallet",
+        "CREATE_SUCCESS": "Password created successfully!"
+    },
+    "CONFIGURATION": {
+        "TITLE": "Configuration",
+        "DESC": "Manage security preferences and application settings",
+        "SECURITY": {
+            "TITLE": "Security Settings",
+            "AUTO_LOCK": "Auto-lock Timeout",
+            "AUTO_LOCK_DESC": "Automatically lock the application after a period of inactivity",
+            "REQUIRE_PASSWORD": "Require Password for Actions",
+            "REQUIRE_PASSWORD_DESC": "Prompt for password when signing transactions or viewing sensitive keys",
+            "DISCONNECT": "Lock Application",
+            "WIPE_DATA": "Delete Device Data",
+            "WIPE_DATA_DESC": "Delete all wallets and configuration permanently",
+            "WIPE_MODAL_TITLE": "Confirm Data Deletion",
+            "WIPE_MODAL_SUBTITLE": "This action cannot be undone. Enter your password to proceed."
+        },
+        "PASSWORD": {
+            "TITLE": "Master Password"
+        },
+        "TIMEOUT_OPTIONS": {
+            "1_MIN": "1 Minute",
+            "5_MIN": "5 Minutes",
+            "15_MIN": "15 Minutes",
+            "30_MIN": "30 Minutes",
+            "1_HOUR": "1 Hour",
+            "60_MIN": "1 Hour",
+            "NEVER": "Never (Not Recommended)"
+        }
+    }
+}
